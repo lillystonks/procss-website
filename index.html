@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ProCSS: tidy and check CSS, HTML and JavaScript on your Mac</title>
+    <meta name="description" content="ProCSS is a Mac app that tidies CSS, HTML and JavaScript, explains what’s wrong in plain English, and checks your whole website. Free for 7 days, then £6.99 once.">
+    <meta name="theme-color" content="#171823">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ProCSS: messy code in, clean code out">
+    <meta property="og:description" content="Tidies your CSS, HTML and JavaScript, explains what’s wrong in plain English, and checks your whole website. For the Mac.">
+    <meta property="og:url" content="https://getprocss.com/">
+    <meta property="og:site_name" content="ProCSS">
+    <meta property="og:image" content="https://getprocss.com/assets/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The ProCSS logo, a folded purple ribbon, beside the words: ProCSS. Messy code in. Clean code out.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://getprocss.com/">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <!-- langs:head -->
+    <link rel="alternate" hreflang="en-GB" href="https://getprocss.com/">
+    <link rel="alternate" hreflang="fr" href="https://getprocss.com/fr/">
+    <link rel="alternate" hreflang="de" href="https://getprocss.com/de/">
+    <link rel="alternate" hreflang="es" href="https://getprocss.com/es/">
+    <link rel="alternate" hreflang="it" href="https://getprocss.com/it/">
+    <link rel="alternate" hreflang="pt-BR" href="https://getprocss.com/pt-br/">
+    <link rel="alternate" hreflang="nl" href="https://getprocss.com/nl/">
+    <link rel="alternate" hreflang="ja" href="https://getprocss.com/ja/">
+    <link rel="alternate" hreflang="x-default" href="https://getprocss.com/">
+    <!-- /langs:head -->
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the page</a>
+
+    <header class="top" id="top">
+      <div class="wrap top-row">
+        <a class="brand" href="#top"><img src="assets/mark.png" alt="" width="34" height="28"><span>ProCSS</span></a>
+        <nav class="top-nav" aria-label="Sections">
+          <a href="#party">Try it</a>
+          <a href="#see">Preview</a>
+          <a href="#site">Whole sites</a>
+          <a href="#price">Price</a>
+          <a href="#questions">Questions</a>
+        </nav>
+        <!-- langs:menu --><details class="langs"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>EN</span></summary><div class="langs-list"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div></details><script>(function(){var d=document.currentScript.previousElementSibling;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})();</script><!-- /langs:menu -->
+        <a class="button small" href="#price">Free trial</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-row">
+          <h1>Messy code in. <span class="line">Clean code out.</span></h1>
+          <div class="hero-side">
+            <p class="lede">ProCSS is a Mac app that tidies your CSS, HTML and JavaScript, tells you what’s wrong in plain English, and fixes what it can.</p>
+            <div class="actions">
+              <a class="button" href="#price">Try it free for 7 days</a>
+              <a class="button ghost" href="#party">Fix something now</a>
+            </div>
+            <p class="fine">Then £6.99, once. No subscription. macOS 14 or later.</p>
+          </div>
+        </div>
+
+        <div class="wrap">
+          <div class="stage is-tidy" id="stage">
+            <div class="ribbon" role="img" aria-label="The ProCSS logo: a lilac ribbon folded into three neat lines">
+              <img src="assets/ribbon.png" width="790" height="645" alt=""><img src="assets/ribbon.png" width="790" height="645" alt=""><img src="assets/ribbon.png" width="790" height="645" alt=""><img src="assets/ribbon.png" width="790" height="645" alt=""><img src="assets/ribbon.png" width="790" height="645" alt="">
+            </div>
+            <div class="strips" aria-hidden="true" translate="no">
+              <span class="strip"><b>.party{</b><em>.party {</em></span>
+              <span class="strip in"><b>display:grid;gap</b><em>display: grid;</em></span>
+              <span class="strip in"><b>:24px;</b><em>gap: 24px;</em></span>
+              <span class="strip in"><b>color:#2b2152;back</b><em>color: #2b2152;</em></span>
+              <span class="strip in"><b>ground:#d4c7ff</b><em>background: #d4c7ff;</em></span>
+              <span class="strip"><b>}</b><em>}</em></span>
+            </div>
+            <button type="button" class="muddle" id="muddle" data-tidy="Tidy it up" data-mess="Mess it up again">Mess it up again</button>
+          </div>
+        </div>
+
+        <figure class="wrap window">
+          <img src="assets/shots/tidy.jpg" width="2000" height="1309" alt="ProCSS with a squashed stylesheet on the left, the same code neatly laid out on the right, and two problems explained underneath, one with a button to change “colour” to “color”.">
+        </figure>
+      </section>
+
+      <section class="party light" id="party">
+        <div class="wrap">
+          <div class="head">
+            <h2>Five typos are ruining this party.</h2>
+            <p>The invitation should be pink, with a big title, balloons in the corners and a sensible amount of cake. ProCSS says what’s wrong the way a friend would. Press its fixes and light the candles.</p>
+          </div>
+          <div class="bench">
+            <div class="code">
+              <div class="lines" id="lines"><span translate="no" class="row"><b>.invite</b> {</span><span translate="no" class="row bad" data-line="background">  <u>backgroud</u>: <s>#ffd3e0</s>;</span>
+              <div class="bubble" data-fix="background"><p>“backgroud” isn’t a CSS property. Did you mean “background”?</p><p class="why">Browsers ignore properties they don’t recognise, so this line has no effect.</p><button type="button">Change to “background”</button></div>
+              <span translate="no" class="row bad" data-line="centre">  <u>text-align</u>: <s>centre</s>;</span>
+              <div class="bubble" data-fix="centre"><p>“centre” isn’t a valid value for “text-align”.</p><p class="why">Browsers skip a declaration whose value they can’t understand, so this line has no effect.</p><button type="button">Change to “center”</button></div>
+              <span translate="no" class="row">}</span><span translate="no" class="row"><b>.title</b> {</span><span translate="no" class="row bad" data-line="size">  <u>font-size</u>: <s>56</s>;</span>
+              <div class="bubble" data-fix="size"><p>“56” isn’t a valid value for “font-size”.</p><p class="why">Browsers skip a declaration whose value they can’t understand, so this line has no effect.</p><button type="button">Add a unit: “56px”</button></div>
+              <span translate="no" class="row">}</span><span translate="no" class="row"><b>.balloons</b> {</span><span translate="no" class="row bad" data-line="absolute">  <u>position</u>: <s>absolut</s>;</span>
+              <div class="bubble" data-fix="absolute"><p>“absolut” isn’t a valid value for “position”.</p><p class="why">Browsers skip a declaration whose value they can’t understand, so this line has no effect.</p><button type="button">Change to “absolute”</button></div>
+              <span translate="no" class="row">}</span><span translate="no" class="row"><b>.cake</b> {</span><span translate="no" class="row bad" data-line="unit">  <u>width</u>: <s>130 px</s>;</span>
+              <div class="bubble" data-fix="unit"><p>“130 px” has a space before its unit.</p><p class="why">A number and its unit have to be written together, like “130px”. Browsers skip the whole line otherwise.</p><button type="button">Change to “130px”</button></div>
+              <span translate="no" class="row">}</span></div>
+            </div>
+            <div class="table">
+              <div class="invite" id="invite">
+                <svg class="balloons" viewBox="0 0 360 210" width="360" height="210" aria-hidden="true"><path d="M34 99q-7 26 3 52t-3 60" fill="none" stroke="#7a1746" stroke-width="1.6" opacity=".5"/><ellipse cx="34" cy="62" rx="27" ry="33" fill="#9174eb"/><path d="M28 101l6-8 6 8z" fill="#9174eb"/><ellipse cx="25" cy="50" rx="5" ry="9" fill="#fff" opacity=".55" transform="rotate(24 25 50)"/><path d="M78 77q-7 26 3 52t-3 60" fill="none" stroke="#7a1746" stroke-width="1.6" opacity=".5"/><ellipse cx="78" cy="40" rx="27" ry="33" fill="#ffb238"/><path d="M72 79l6-8 6 8z" fill="#ffb238"/><ellipse cx="69" cy="28" rx="5" ry="9" fill="#fff" opacity=".55" transform="rotate(24 69 28)"/><path d="M290 81q-7 26 3 52t-3 60" fill="none" stroke="#7a1746" stroke-width="1.6" opacity=".5"/><ellipse cx="290" cy="44" rx="27" ry="33" fill="#ff6b81"/><path d="M284 83l6-8 6 8z" fill="#ff6b81"/><ellipse cx="281" cy="32" rx="5" ry="9" fill="#fff" opacity=".55" transform="rotate(24 281 32)"/><path d="M330 111q-7 26 3 52t-3 60" fill="none" stroke="#7a1746" stroke-width="1.6" opacity=".5"/><ellipse cx="330" cy="74" rx="27" ry="33" fill="#3fb8a5"/><path d="M324 113l6-8 6 8z" fill="#3fb8a5"/><ellipse cx="321" cy="62" rx="5" ry="9" fill="#fff" opacity=".55" transform="rotate(24 321 62)"/></svg>
+                <p class="title">Party!</p>
+                <p class="when">Saturday at four, at ours.<br>Bring a biscuit. Bring two, if you’re sharing.</p>
+                <svg class="cake" viewBox="0 0 206 190" width="440" role="img" aria-label="A birthday cake with five candles"><g class="candle"><rect x="54" y="38" width="7" height="30" rx="2" fill="#9174eb"/><path class="flame" d="M57.5 12c8 10 8 22 0 24c-8-2-8-14 0-24z" fill="#ff9d1c"/></g><g class="candle"><rect x="77" y="38" width="7" height="30" rx="2" fill="#3fb8a5"/><path class="flame" d="M80.5 12c8 10 8 22 0 24c-8-2-8-14 0-24z" fill="#ff9d1c"/></g><g class="candle"><rect x="100" y="38" width="7" height="30" rx="2" fill="#ff6b81"/><path class="flame" d="M103.5 12c8 10 8 22 0 24c-8-2-8-14 0-24z" fill="#ff9d1c"/></g><g class="candle"><rect x="123" y="38" width="7" height="30" rx="2" fill="#3f7fd0"/><path class="flame" d="M126.5 12c8 10 8 22 0 24c-8-2-8-14 0-24z" fill="#ff9d1c"/></g><g class="candle"><rect x="146" y="38" width="7" height="30" rx="2" fill="#9174eb"/><path class="flame" d="M149.5 12c8 10 8 22 0 24c-8-2-8-14 0-24z" fill="#ff9d1c"/></g><rect x="30" y="66" width="146" height="56" rx="12" fill="#fff6e6"/><path d="M30 84V78a12 12 0 0 1 12-12h122a12 12 0 0 1 12 12v8c0 14-18 14-18 2c0 18-20 18-20 2c0 12-18 12-18 0c0 20-22 20-22 0c0 12-18 12-18 0c0 16-20 16-20 0c0 18-30 18-30-6z" fill="#ff7fa3"/><rect x="14" y="116" width="178" height="58" rx="12" fill="#b4693f"/><path d="M14 140h178" stroke="#fff6e6" stroke-width="9"/><rect x="4" y="172" width="198" height="12" rx="6" fill="#9174eb"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="finish">
+            <p id="done" role="status" data-left="{n} to go." data-last="One to go." data-done="The party’s on! In ProCSS, Fix All does the lot in one click."></p>
+            <button type="button" class="button ghost" id="again" hidden>Ruin it again</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="slips cream" id="slips">
+        <div class="wrap">
+          <div class="head">
+            <h2>Small slips make a big mess.</h2>
+            <p>This is the same page twice. On the left its stylesheet has six typos. On the right, ProCSS has fixed them. Drag the handle across.</p>
+          </div>
+          <div class="compare" id="compare">
+            <img src="assets/shots/shop-mended.jpg" width="1800" height="1152" loading="lazy" alt="A plant shop’s page as it should be: a centred heading, the menu at the top right, and three plants side by side on white cards.">
+            <img class="over" src="assets/shots/shop-muddled.jpg" width="1800" height="1152" loading="lazy" alt="The same page with six typos in its CSS: the menu has dropped under the logo, the heading has slid left, and one enormous fern fills the screen.">
+            <span class="tag left">Six typos</span><span class="tag right">Fixed</span>
+            <span class="handle" aria-hidden="true"></span>
+            <input type="range" id="cut" min="0" max="100" value="60" aria-label="How much of the page with typos to show">
+          </div>
+          <p class="typos">The six: <code>flx</code> <code>centre</code> <code>dsiplay</code> <code>border-raduis</code> <code>backgroud</code> <code>130 px</code></p>
+        </div>
+      </section>
+
+      <section class="see" id="see">
+        <div class="wrap">
+          <div class="head">
+            <h2>See the page. Ask it why.</h2>
+            <p>The preview is your real page, with its styles and pictures, and it changes as you type.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Two ways to understand your CSS">
+            <button type="button" role="tab" id="tab-inspect" aria-controls="see-pane" aria-selected="true" data-shot="inspect" data-says="Click anything on the page to see every rule that styles it, the strongest first, with a link to the exact line. Settings that another rule beats are crossed out.">Inspect</button>
+            <button type="button" role="tab" id="tab-explain" aria-controls="see-pane" aria-selected="false" tabindex="-1" data-shot="explain" data-alt="ProCSS explaining a grid rule line by line: as many columns as fit, each at least 150px wide and stretched to share the space." data-says="Put the cursor in any CSS rule to read what it does, line by line. Handy for code you inherited, or wrote a year ago.">Explain</button>
+          </div>
+          <div id="see-pane" role="tabpanel" aria-labelledby="tab-inspect">
+            <p class="says" id="see-says">Click anything on the page to see every rule that styles it, the strongest first, with a link to the exact line. Settings that another rule beats are crossed out.</p>
+            <figure class="window">
+              <img id="see-shot" src="assets/shots/inspect.jpg" width="2000" height="1309" loading="lazy" alt="A heading picked out in ProCSS’s preview of a plant shop’s page, with the two CSS rules that style it listed underneath and the line each one is on.">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="band light pale" id="site">
+        <div class="wrap split">
+          <div>
+            <h2>Check the whole website before your visitors do.</h2>
+            <p>Drop in your site’s folder and get one report. Many findings come with a Fix button, and Undo puts everything back.</p>
+            <dl class="finds">
+              <div><dt>Broken links</dt><dd>Pages and pictures that aren’t there, or have the wrong capitals.</dd></div>
+              <div><dt>Accessibility</dt><dd>Anything that gets in the way of a screen reader, a keyboard or bigger text.</dd></div>
+              <div><dt>Search engines</dt><dd>Titles, descriptions and sharing pictures, with a preview of every page to rewrite them in.</dd></div>
+              <div><dt>Web standards</dt><dd>HTML that’s out of place, out of date or misspelt.</dd></div>
+              <div><dt>Hard-to-read text</dt><dd>Colours too close to their background, with a shade that works.</dd></div>
+              <div><dt>Browser support</dt><dd>CSS that some browsers don’t understand yet.</dd></div>
+              <div><dt>Leftovers</dt><dd>Styles nothing uses, settings that never apply, and near-identical colours.</dd></div>
+            </dl>
+          </div>
+          <figure class="window">
+            <img src="assets/shots/check.jpg" width="1640" height="1280" loading="lazy" alt="ProCSS’s report on a four-page plant shop site: 14 findings, including a missing picture, a file name with the wrong capitals and a button whose text is hard to read, each with a fix and an Ignore button.">
+          </figure>
+        </div>
+      </section>
+
+      <section class="band" id="folders">
+        <div class="wrap split flip">
+          <div>
+            <h2>From a folder to your server.</h2>
+            <p>Tidy or minify every file in a folder at once. Or have ProCSS watch the folder and do each file again whenever you save it.</p>
+            <p>When it’s ready, send it to your web server over SFTP, FTPS or FTP. ProCSS remembers what it sent, so next time only the files you changed go up.</p>
+            <p>Your list of servers and their passwords can follow you to your other Macs through your own iCloud.</p>
+          </div>
+          <figure class="window">
+            <img src="assets/shots/folder.jpg" width="1440" height="1040" loading="lazy" alt="Four files from the plant shop site after minifying, each with its size before and after, and buttons to watch the folder or upload it.">
+          </figure>
+        </div>
+      </section>
+
+      <section class="band light" id="anywhere">
+        <div class="wrap">
+          <div class="head">
+            <h2>Copy. Press. Paste.</h2>
+            <p>In any app, copy some code and press the shortcut. What you paste back is tidy, or as small as it goes. Try it here, with the buttons or the real keys.</p>
+          </div>
+          <div class="keys-row">
+            <div class="pad">
+              <pre id="pad" tabindex="0" aria-label="Some code to tidy"><code></code></pre>
+              <p class="size" id="size" role="status" data-words="{n} characters"></p>
+            </div>
+            <div class="keys">
+              <button type="button" data-key="T"><span class="caps"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>⌘</kbd><kbd>T</kbd></span> Tidy</button>
+              <button type="button" data-key="M"><span class="caps"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>⌘</kbd><kbd>M</kbd></span> Minify</button>
+              <button type="button" class="reset" data-key="Z">Muddle it again</button>
+            </div>
+          </div>
+          <dl class="places">
+            <div><dt>In the Finder</dt><dd>Right-click a file or folder and choose Tidy with ProCSS.</dd></div>
+            <div><dt>With the space bar</dt><dd>Quick Look shows CSS and JavaScript files in colour, with their problems marked.</dd></div>
+            <div><dt>In Shortcuts</dt><dd>Build tidying, minifying, fixing and checking into your own shortcuts.</dd></div>
+            <div><dt>In your project’s style</dt><dd>If your project has Prettier or EditorConfig settings, ProCSS follows them.</dd></div>
+            <div><dt>On your Mac</dt><dd>Your code is tidied and checked on your Mac. No AI, no account, and it works offline.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="price" id="price">
+        <div class="wrap price-row">
+          <div>
+            <h2>Try it for a week. Keep it for £6.99.</h2>
+            <p>ProCSS is a free download. Start the trial and the whole app is yours for seven days. After that, one payment of £6.99 unlocks it for good. There is no subscription.</p>
+            <p>Some of it stays free either way: checking your code, explaining it, the preview, and the report on your website.</p>
+          </div>
+          <div class="ticket">
+            <img src="assets/icon.png" width="104" height="104" alt="" loading="lazy">
+            <p class="amount"><strong>£6.99</strong> once</p>
+            <ul>
+              <li>Free for 7 days first</li>
+              <li>CSS, SCSS, Less, HTML, JavaScript, TypeScript and JSON</li>
+              <li>All your Macs on the same Apple Account</li>
+              <li>macOS 14 or later</li>
+            </ul>
+            <a class="button block" href="#price" id="store">Get ProCSS on the Mac App Store</a>
+            <p class="soon" id="soon" role="status" data-soon="ProCSS isn’t on the App Store yet. It’s coming soon."></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="questions cream" id="questions">
+        <div class="wrap narrow">
+          <h2>Questions</h2>
+          <details>
+            <summary>Do I need to know CSS well to use it?</summary>
+            <p>No. Every problem comes with a sentence on what it means, and Explain tells you what a rule does. If you do know it well, ProCSS saves you the hunting.</p>
+          </details>
+          <details>
+            <summary>Will tidying change how my site looks?</summary>
+            <p>Tidying is meant to change only how the code is laid out. Fixes do change what your code does, because that’s the point of them, so you choose each one and can undo it.</p>
+          </details>
+          <details>
+            <summary>Does my code leave my Mac?</summary>
+            <p>Only when you upload it to your own server. Tidying and checking happen on your Mac. If your page uses something from the web, such as a font, the preview loads it as a browser would.</p>
+          </details>
+          <details>
+            <summary>Does it write code for me?</summary>
+            <p>No, and there’s no AI in it. It tidies, checks and explains the code you have.</p>
+          </details>
+          <details>
+            <summary>What happens after the 7 days?</summary>
+            <p>You can still open and check code, read explanations, use the preview and run the website report. Copying, saving and uploading the tidy version, and the Fix buttons, need the one-off purchase.</p>
+          </details>
+          <details>
+            <summary>Does it help while I’m typing?</summary>
+            <p>Yes. Type “font” and a list offers font-size, font-weight and the rest, then the values each one takes. It knows your own colours and class names too. You can turn it off.</p>
+          </details>
+          <details>
+            <summary>Which languages is the app in?</summary>
+            <p>English, French, German, Spanish, Italian, Brazilian Portuguese, Dutch and Japanese. It follows your Mac’s language.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-row">
+        <a class="brand" href="#top"><img src="assets/mark.png" alt="" width="30" height="25"><span>ProCSS</span></a>
+        <nav class="foot-links" aria-label="More">
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="mailto:support@getprocss.com">support@getprocss.com</a>
+        </nav>
+        <p>© 2026 Lilly Reid</p>
+      </div>
+    <!-- langs:foot --><div class="wrap foot-langs"><nav aria-label="Languages"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></nav></div><!-- /langs:foot -->
+    </footer>
+
+    <script src="script.js" defer></script>
+  <!-- langs:hint --><script>(function(){var W={"fr": ["fr", "Cette page existe dans votre langue : Français.", "Voir", "Fermer"], "de": ["de", "Diese Seite gibt es auch auf Deutsch.", "Anzeigen", "Schließen"], "es": ["es", "También puedes ver esta página en tu idioma: Español.", "Ver", "Cerrar"], "it": ["it", "Questa pagina c’è anche nella tua lingua: Italiano.", "Mostra", "Chiudi"], "pt": ["pt-br", "Esta página também está disponível em Português.", "Ver", "Fechar"], "nl": ["nl", "Deze pagina is er ook in het Nederlands.", "Bekijken", "Sluiten"], "ja": ["ja", "このページは日本語でもご覧いただけます。", "表示する", "閉じる"]},P="";try{if(localStorage.getItem("lang-hint"))return}catch(e){}var L=navigator.languages||[navigator.language||""];for(var i=0;i<L.length;i++){var c=(L[i]||"").toLowerCase().split("-")[0];if(c==="en")return;var w=W[c];if(w){var b=document.createElement("div");b.className="lang-hint";b.lang=c;var t=document.createElement("span");t.textContent=w[1];var a=document.createElement("a");a.href="/"+w[0]+"/"+P;a.textContent=w[2];var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",w[3]);x.textContent="\u00d7";x.onclick=function(){b.remove();try{localStorage.setItem("lang-hint","1")}catch(e){}};b.append(t,a,x);document.body.prepend(b);return}}})();</script><!-- /langs:hint -->
+  </body>
+</html>
