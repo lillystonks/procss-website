@@ -208,7 +208,21 @@ button.button {
 /* Opening */
 
 .hero {
+  position: relative;
+  isolation: isolate;
   padding-top: clamp(48px, 7vw, 96px);
+}
+
+/* A lilac glow behind the heading, as on the other apps' sites. */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(70% 46% at 50% 0%, rgba(145, 116, 235, 0.44), transparent 70%),
+    radial-gradient(50% 36% at 50% 62%, rgba(172, 151, 248, 0.12), transparent 70%);
 }
 
 .hero-row {
@@ -948,25 +962,63 @@ kbd {
 /* Price */
 
 .price {
+  position: relative;
+  isolation: isolate;
   background: var(--panel);
+}
+
+.price::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(40% 60% at 76% 50%, rgba(145, 116, 235, 0.26), transparent 72%);
 }
 
 .price-row {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: clamp(32px, 6vw, 88px);
 }
 
 .ticket {
-  padding: 32px;
-  border-radius: 20px;
-  background: var(--navy);
-  box-shadow: 0 0 0 1px var(--line);
+  padding: clamp(28px, 4vw, 40px);
+  border-radius: 28px;
+  background: linear-gradient(180deg, #24263a, var(--navy));
+  box-shadow: 0 0 0 1px var(--line), 0 40px 80px -36px rgba(0, 0, 0, 0.85);
+  text-align: center;
+}
+
+.ticket img {
+  margin: 0 auto 14px;
+  border-radius: 24px;
+  box-shadow: 0 16px 36px -14px rgba(0, 0, 0, 0.8);
+}
+
+.ticket-name {
+  color: var(--ink);
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.price-row .ticket-name {
+  margin-top: 0;
+  color: var(--ink);
 }
 
 .price-row .amount {
-  margin-top: 14px;
+  margin-top: 6px;
+}
+
+.amount strong {
+  font-size: clamp(3rem, 6vw, 4rem);
+}
+
+.ticket .button {
+  box-shadow: 0 14px 34px -12px rgba(172, 151, 248, 0.75);
 }
 
 .amount strong {
@@ -978,14 +1030,29 @@ kbd {
 
 .ticket ul {
   display: grid;
-  gap: 8px;
-  margin: 20px 0 26px;
-  padding-left: 1.1em;
+  gap: 12px;
+  margin: 24px 0 30px;
+  padding: 0;
+  list-style: none;
   color: var(--soft);
+  text-align: left;
 }
 
-.ticket li::marker {
-  color: var(--lilac);
+.ticket li {
+  position: relative;
+  padding-left: 36px;
+}
+
+/* A round lilac tick. */
+.ticket li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--lilac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23171823' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 24px no-repeat;
 }
 
 .price-row .soon {
