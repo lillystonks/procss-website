@@ -1156,6 +1156,81 @@ details p {
   overflow-wrap: anywhere;
 }
 
+/* Our other apps: the strip above the foot. The HTML comes from ../our-apps/stamp.py. */
+
+.apps {
+  padding: clamp(56px, 8vw, 96px) 0;
+}
+
+.apps h2 {
+  margin-bottom: 28px;
+  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+}
+
+.apps-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  height: 100%;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--panel);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.app-card:hover {
+  border-color: var(--lilac);
+  background: var(--raised);
+}
+
+.app-card img {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+}
+
+.app-words {
+  display: grid;
+  gap: 4px;
+}
+
+.app-words strong {
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.app-words span {
+  color: var(--soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.app-words small {
+  margin-top: 4px;
+  color: var(--lilac);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+@media (min-width: 860px) {
+  .apps-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* Foot */
 
 .foot {
